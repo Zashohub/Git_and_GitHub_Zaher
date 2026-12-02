@@ -1,17 +1,4 @@
 [
-  {
-    "id": 1,
-    "name": "Zaheer",
-    "role": "DevOps Engineer"
-  },
-  {
-    "id": 2,
-    "name": "Brock",
-    "role": "Cloud Architect"
-  },
-  {
-    "id": 3,
-    "name": "Rohit sir mentor",
-    "role": "Lead Instructor"
-  }
+  {"id": 1, "name": "Zaheer", "role": "Junior Developer"},
+  {"id": 2, "name": "Brock", "role": "System Admin"}
 ]
