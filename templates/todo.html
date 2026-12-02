@@ -1,21 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>To-Do Item Submission</title>
-</head>
+<head><meta charset="UTF-8"><title>To-Do Item Submission</title></head>
 <body style="font-family: Arial, sans-serif; margin: 40px;">
     <h2>Add New To-Do Item</h2>
     <form method="POST" action="/submittodoitem" style="max-width: 400px;">
         <label for="itemName">Item Name:</label><br>
         <input type="text" id="itemName" name="itemName" required style="width: 100%; padding: 8px; margin: 6px 0 14px 0;"><br>
-
         <label for="itemDescription">Item Description:</label><br>
         <textarea id="itemDescription" name="itemDescription" required style="width: 100%; padding: 8px; margin: 6px 0 14px 0;"></textarea><br>
-
-        <button type="submit" style="padding: 10px 20px; background-color: #1e3a8a; color: white; border: none; border-radius: 4px;">
-            Submit To-Do Item
-        </button>
+        <button type="submit" style="padding: 10px 20px; background-color: #1e3a8a; color: white; border: none; border-radius: 4px;">Submit To-Do Item</button>
     </form>
 </body>
 </html>
