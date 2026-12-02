@@ -1,4 +1,5 @@
 [
-  {"id": 1, "name": "Zaheer", "role": "Junior Developer"},
-  {"id": 2, "name": "Brock", "role": "System Admin"}
+  {"id": 1, "name": "Zaheer", "role": "Senior DevOps Engineer", "location": "Hyderabad"},
+  {"id": 2, "name": "Brock", "role": "Lead Cloud Architect", "location": "Hyderabad"},
+  {"id": 3, "name": "Rohit sir mentor", "role": "Principal DevOps Mentor", "location": "India"}
 ]
